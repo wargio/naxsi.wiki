@@ -1,4 +1,4 @@
-# Be sure when you clone the repository to fetch all the submodules.
+**Be sure when you clone the repository to fetch all the submodules.**
 
 ## Compiling Naxsi with tarball Nginx.
 
