@@ -41,6 +41,10 @@ Naxsi is splitted in various configuration files that should be configured based
 
 Once compiled dynamically compiled, you will have a shared library which will need to be loaded by nginx by adding an entry to the `nginx.conf` file.
 
+```nginx
+load_module /usr/lib/nginx/modules/ngx_http_naxsi_module.so;
+```
+
 The other files to include are splitted in rules, whitelists and the configuration for each nginx locations.
 
 ### Rules
