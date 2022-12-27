@@ -47,7 +47,7 @@ The other files to include are splitted in rules, whitelists and the configurati
 
 A rule is a simple line starting with `MainRule` or `BasicRule`, which describes what to block or allow, based on the active configuration, for example:
 
-```
+```nginx
 MainRule id:20000002 "s:$UWA:8" "str:.sql" "mz:URL" "msg:file access to .sql";
 BasicRule id:20000002 "s:$UWA:8" "str:.sql" "mz:URL" "msg:file access to .sql";
 ```
@@ -56,7 +56,7 @@ BasicRule id:20000002 "s:$UWA:8" "str:.sql" "mz:URL" "msg:file access to .sql";
 
 A whitelist rule instead starts like a rule using `MainRule` or `BasicRule`, but contains the keyword `wl:`, for example:
 
-```
+```nginx
 MainRule wl:1000,1009,1315 "mz:$BODY_VAR:_wp_http_referer";
 BasicRule wl:1000,1009,1315 "mz:$BODY_VAR:_wp_http_referer";
 ```
@@ -67,7 +67,7 @@ To instruct naxsi to block (or allow) requests to go through, you need to define
 
 Example of configuration:
 
-```
+```nginx
 location / {
 	SecRulesEnabled;
 	DeniedUrl "/RequestDenied";
